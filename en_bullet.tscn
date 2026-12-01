@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bl0rowra7f2x7"]
+
+[ext_resource type="Script" uid="uid://b8bsb4v3ai6tt" path="res://en_bullet.gd" id="1_rbc8e"]
+[ext_resource type="Texture2D" uid="uid://dlar30nu5r5vw" path="res://squared.png" id="2_a7n4r"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(16, 16)
+
+[node name="EnBullet" type="Area2D" unique_id=305654066]
+script = ExtResource("1_rbc8e")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=896633264]
+scale = Vector2(0.02469134, 0.02469134)
+texture = ExtResource("2_a7n4r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=344177885]
+shape = SubResource("RectangleShape2D_g4v7s")

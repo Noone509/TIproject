@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bk2g2cssxjfxm"]
+
+[ext_resource type="Script" uid="uid://cllehx1ecol81" path="res://enemy_ranged.gd" id="1_uxmp5"]
+[ext_resource type="Texture2D" uid="uid://dlar30nu5r5vw" path="res://squared.png" id="2_emokg"]
+
+[node name="En2" type="CharacterBody2D" unique_id=1036004047]
+visible = false
+position = Vector2(221, 87)
+collision_layer = 15
+collision_mask = 15
+script = ExtResource("1_uxmp5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=800993662]
+scale = Vector2(0.06790123, 0.06790123)
+texture = ExtResource("2_emokg")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=20268718]
+scale = Vector2(0.06790123, 0.06790123)
+polygon = PackedVector2Array(-324, -324, -324, 324, 324, 324, 324, -324)

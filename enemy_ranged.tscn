@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bk2g2cssxjfxm"]
+
+[ext_resource type="Script" uid="uid://cllehx1ecol81" path="res://enemy_ranged.gd" id="1_uxmp5"]
+[ext_resource type="Texture2D" uid="uid://dlar30nu5r5vw" path="res://squared.png" id="2_emokg"]
+[ext_resource type="PackedScene" uid="uid://bl0rowra7f2x7" path="res://en_bullet.tscn" id="2_pecad"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(56, 56)
+
+[node name="En2" type="CharacterBody2D" unique_id=1036004047]
+position = Vector2(221, 87)
+collision_layer = 15
+collision_mask = 15
+script = ExtResource("1_uxmp5")
+bullet_scene = ExtResource("2_pecad")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=800993662]
+position = Vector2(-3.8146973e-06, -3.8146973e-06)
+scale = Vector2(0.084876545, 0.084876545)
+texture = ExtResource("2_emokg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1323837545]
+shape = SubResource("RectangleShape2D_g4v7s")
