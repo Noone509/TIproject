@@ -18,9 +18,9 @@ progression, upgrades, and local co-op multiplayer.
 - [x] Basic movement and aiming system
 - [ ] Improved movement and aiming
 - [ ] Basic weapon system (damage, cooldown, visible gun model)
-- [ ] Ammo system
+- [x] Ammo system
 - [ ] Ammo pickups
-- [ ] Health pickups
+- [x] Health pickups
 - [ ] Damage numbers
 - [ ] Screen shake
 ### Weapons & Combat
@@ -39,10 +39,11 @@ enemies.
 - [ ] Multiple wave spawn patternsDodaj komentarzWyróżnij
 - [ ] Enemy death particles and effects
 - [ ] Enemy money drops
-- [ ] Additional enemy types:
+- [ ] Enemy types:
+- Walkers - done
 - Swarmers
 - Tanks
-- Shooters
+- Shooters - done
 - Exploders
 - [ ] Elite and mini-boss variants
 - [ ] Boss fights
