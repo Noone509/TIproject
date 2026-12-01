@@ -36,7 +36,7 @@ enemies.
 ### Enemies & Waves
 - [ ] Map-wide wave spawner
 - [ ] 2–3 basic enemy types
-- [ ] Multiple wave spawn patternsDodaj komentarzWyróżnij
+- [ ] Multiple wave spawn patterns
 - [ ] Enemy death particles and effects
 - [ ] Enemy money drops
 - [ ] Enemy types:
