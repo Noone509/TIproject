@@ -1,6 +1,5 @@
 extends CharacterBody2D
 
-
 @export var speed: float = 130.0
 @export var max_hp: int = 2
 @export var preferred_distance: float = 180.0

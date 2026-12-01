@@ -1,10 +1,18 @@
 [gd_scene format=3 uid="uid://8ue2mkf1mlg5"]
 
-[ext_resource type="Script" uid="uid://id0dn4s7v1cc" path="res://health_pack.gd" id="1_xab54"]
+[ext_resource type="Script" uid="uid://bs7vfnfksawyg" path="res://health_pack.gd" id="1_xab54"]
+[ext_resource type="Texture2D" uid="uid://dlar30nu5r5vw" path="res://squared.png" id="2_bboee"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8ne0m"]
+size = Vector2(10, 3)
 
 [node name="HealthPack" type="Area2D" unique_id=759443766]
 script = ExtResource("1_xab54")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=832534873]
+shape = SubResource("RectangleShape2D_8ne0m")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=673097979]
+position = Vector2(-2.3841858e-07, 1.1920929e-07)
+scale = Vector2(0.0160108, 0.0052083344)
+texture = ExtResource("2_bboee")

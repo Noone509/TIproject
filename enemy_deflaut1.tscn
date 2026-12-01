@@ -4,7 +4,6 @@
 [ext_resource type="Texture2D" uid="uid://dlar30nu5r5vw" path="res://squared.png" id="2_vh6nj"]
 
 [node name="En1" type="CharacterBody2D" unique_id=1036004047]
-position = Vector2(221, 87)
 collision_layer = 15
 collision_mask = 15
 script = ExtResource("1_w812h")

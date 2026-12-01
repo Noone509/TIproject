@@ -8,7 +8,6 @@
 size = Vector2(56, 56)
 
 [node name="En2" type="CharacterBody2D" unique_id=1036004047]
-position = Vector2(221, 87)
 collision_layer = 15
 collision_mask = 15
 script = ExtResource("1_uxmp5")
