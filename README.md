@@ -19,7 +19,7 @@ progression, upgrades, and local co-op multiplayer.
 - [ ] Improved movement and aiming
 - [ ] Basic weapon system (damage, cooldown, visible gun model)
 - [x] Ammo system
-- [ ] Ammo pickups
+- [x] Ammo pickups
 - [x] Health pickups
 - [ ] Damage numbers
 - [ ] Screen shake
