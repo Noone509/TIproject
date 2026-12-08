@@ -38,7 +38,7 @@ enemies.
 - [ ] 2–3 basic enemy types
 - [ ] Multiple wave spawn patterns
 - [ ] Enemy death particles and effects
-- [ ] Enemy money drops
+- [ ] Enemy loot drops
 - [ ] Enemy types:
 - Walkers - done
 - Swarmers
